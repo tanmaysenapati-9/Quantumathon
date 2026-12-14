@@ -1,0 +1,35 @@
+#circuitDialog{width:min(960px,96vw);max-height:92vh;padding:0;color:#eaf2ff;background:#0e182a}
+#circuitDialog .circuit-body{padding:clamp(16px,3vw,28px);display:grid;gap:18px}
+.circuit-header,.circuit-selector,.stage-row,.circuit-caption,.trace-decision{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.circuit-header h2{font-size:clamp(21px,4vw,28px)}
+.circuit-header button{width:42px;height:42px}
+.circuit-selector{justify-content:space-between}
+.circuit-selector label,.circuit-selector p{margin:0}
+.circuit-selector select{width:auto;max-width:100%}
+.circuit-graph{background:#0a1120;border:1px solid #2b3c58;border-radius:12px;overflow:hidden}
+.circuit-graph svg{display:block;width:100%;height:auto;max-height:240px}
+.circuit-graph text{font:16px monospace;fill:#d9e7fe}
+.stage-row{gap:6px}
+.stage-row button{flex:1 1 auto;font-size:14px;padding:0 10px}
+.stage-row button[aria-pressed=true]{background:#234d82;border-color:#70acff;color:white}
+.stage-copy{min-height:3em}
+.trace-decision{padding:12px 15px;background:#14273b;border-left:3px solid #77aaff;border-radius:6px;line-height:1.5}
+.trace-decision.accepted{border-color:#44dfa9}
+.circuit-columns{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(220px,1fr);gap:18px}
+.circuit-columns h3{margin:0 0 8px}
+.state-chart{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.state-chart button{position:relative;font-family:monospace;padding:0 4px;height:47px;flex-direction:column;gap:2px;overflow:hidden;background:#101e32}
+.state-chart button[aria-pressed=true]{outline:2px solid #8dbdff;outline-offset:-2px}
+.state-chart small{font-size:12px;color:#b6cae3}
+.state-chart i{position:absolute;bottom:0;left:0;height:3px;background:#6da4ff}
+.state-chart .winner i{background:#55dfb3}
+.circuit-detail{padding:15px;border:1px solid var(--edge);border-radius:10px;background:#111e33}
+.circuit-detail dl{margin:5px 0;display:grid;grid-template-columns:1fr auto;gap:8px;font-size:14px}
+.circuit-detail dt{color:#b7c6db}
+.circuit-detail dd{margin:0;font-family:monospace}
+.circuit-detail .swap-info,.circuit-caption,.circuit-context{font-size:14px;color:#b3c2d8}
+.circuit-caption{line-height:1.4;margin:0}
+#circuitLaunch{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px;padding:16px 20px}
+#circuitLaunch p{margin:4px 0 0}
+@media(max-width:700px){.circuit-columns{grid-template-columns:1fr}.stage-copy{min-height:0}#circuitDialog{width:96vw}.stage-row button{font-size:13px}.circuit-graph svg{min-height:120px}}
+@media(max-width:820px){nav{overflow-x:auto;gap:14px;justify-content:flex-start}nav button{white-space:nowrap}nav button svg{display:none}}
